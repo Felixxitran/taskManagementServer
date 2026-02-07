@@ -1,0 +1,33 @@
+STACCIO SERVER - ABSOLUTE FILE PATHS
+=====================================
+
+BASE PATH:
+/sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server
+
+CORE APPLICATION FILES:
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/index.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/lib/prisma.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/middleware/auth.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/controllers/authController.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/controllers/projectController.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/controllers/taskController.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/routes/auth.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/routes/projects.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/routes/tasks.ts
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/src/seed.ts
+
+CONFIGURATION FILES:
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/package.json
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/tsconfig.json
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/.env
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/.gitignore
+
+DATABASE SCHEMA:
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/prisma/schema.prisma
+
+DOCUMENTATION:
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/README.md
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/SETUP_INSTRUCTIONS.md
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/FILE_MANIFEST.md
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/QUICK_REFERENCE.md
+  /sessions/vibrant-busy-volta/mnt/Documents/staccio-project-1/server/ABSOLUTE_PATHS.txt
